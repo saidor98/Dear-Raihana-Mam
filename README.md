@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Dear Raihana Mam ❤️ — A Special Tribute From Your Student
 
 A museum-quality, production-grade static tribute website dedicated to Raihana Mam — a beloved teacher and a second mother. Created with respect, gratitude, and love by her student Zihad.
@@ -109,3 +110,6 @@ Made with Respect & Gratitude — By Zihad
 ---
 
 *Built as a static, zero-dependency tribute. No frameworks, no build step required — just HTML, CSS, and JavaScript.*
+=======
+# Dear-Raihana-Mam
+>>>>>>> 940d6e296556ed392a059a8216d2a1da1b138d01
