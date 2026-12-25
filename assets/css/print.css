@@ -1,0 +1,111 @@
+/*! ----------------------------------------------------------------
+   Dear Raihana Mam — Print
+   Hides nav/controls, formats clean paginated pages
+   ------------------------------------------------------------------ */
+@media print {
+  * {
+    background: transparent !important;
+    color: #000 !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+
+  /* Hide UI controls on print */
+  .site-header,
+  .site-drawer,
+  .drawer-backdrop,
+  .mobile-menu-btn,
+  .print-btn,
+  .theme-toggle,
+  .lightbox,
+  .scroll-progress,
+  .no-print,
+  .print-only {
+    display: none !important;
+  }
+
+  body {
+    background: #fff !important;
+    color: #000 !important;
+    font-size: 11pt;
+    line-height: 1.5;
+  }
+
+  .container {
+    max-width: 100%;
+    padding: 0;
+  }
+
+  /* Keep page titles & headings dark */
+  h1, h2, h3, h4, .page-title, .section-title {
+    color: #000 !important;
+    page-break-after: avoid;
+  }
+
+  a[href]::after {
+    content: " (" attr(href) ")";
+    font-size: 0.75rem;
+    color: #666;
+    text-decoration: none;
+  }
+
+  /* Section pages each start on a new page */
+  section[id] {
+    page-break-before: always;
+    page-break-after: avoid;
+  }
+  section[id]:first-of-type {
+    page-break-before: auto;
+  }
+
+  /* Image handling */
+  img {
+    page-break-inside: avoid;
+    max-width: 100% !important;
+  }
+
+  .gallery {
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 0.5rem !important;
+  }
+
+  .gallery figure {
+    border: 1px solid #999 !important;
+    aspect-ratio: 4 / 5 !important;
+    page-break-inside: avoid;
+  }
+
+  .quote-card {
+    border: 1px solid #999 !important;
+    border-left: 4px solid #000 !important;
+    page-break-inside: avoid;
+    background: #fff !important;
+    color: #000 !important;
+  }
+
+  .quote-card p,
+  .quote-card .cite {
+    color: #000 !important;
+  }
+
+  /* Remove decorative gradients/hairlines */
+  .section-title::after {
+    display: none !important;
+  }
+
+  .botanical-divider,
+  .divider--gold {
+    display: none !important;
+  }
+
+  .page-subtitle {
+    color: #333 !important;
+  }
+
+  /* Signature / attribution keep together */
+  .signature,
+  .attribution {
+    page-break-inside: avoid;
+  }
+}

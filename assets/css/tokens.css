@@ -1,0 +1,97 @@
+/*! ----------------------------------------------------------------
+   Dear Raihana Mam — Design Tokens
+   Editorial Soft Floral Luxury
+   ------------------------------------------------------------------ */
+
+/* Root — default theme "blush" */
+:root[data-theme="blush"],
+:root {
+  /* Canvas / surfaces */
+  --bg-canvas: #FDECEF;      /* soft floral wash */
+  --bg-surface: #FFFFFF;     /* editorial card surface */
+  --bg-elevated: #FFF8F9;    /* subtle lift */
+
+  /* Ink */
+  --ink-primary: #2B171E;    /* high-contrast body text */
+  --ink-heading: #4A2330;    /* deep rose/burgundy display headings */
+  --ink-muted: #6E4A56;      /* muted supporting text */
+
+  /* Accent (WCAG AA-safe gold) */
+  --accent-gold: #B88E1A;    /* accents, borders, hairlines */
+  --accent-gold-decor: #C9A227; /* decorative rules only */
+
+  /* Derived */
+  --border-color: rgba(184, 142, 26, 0.35);
+  --border-color-soft: rgba(184, 142, 26, 0.18);
+  --shadow-inner: inset 0 0 0 1px rgba(184, 142, 26, 0.2);
+  --focus-ring: 0 0 0 3px rgba(184, 142, 26, 0.45);
+
+  /* Typography */
+  --font-heading: 'Playfair Display', serif;
+  --font-body-en: 'Poppins', sans-serif;
+  --font-body-bn: 'Hind Siliguri', 'Noto Sans Bengali', sans-serif;
+  --font-display: 'Playfair Display', serif;
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+
+  /* Border radius */
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-full: 9999px;
+
+  /* Transitions */
+  --ease-soft: cubic-bezier(0.23, 1, 0.32, 1);
+  --dur-fast: 180ms;
+  --dur-base: 300ms;
+
+  /* Z-index scale */
+  --z-drawer: 60;
+  --z-header: 50;
+  --z-lightbox: 100;
+  --z-toast: 110;
+}
+
+/* ----------------------------------------------------------------
+   Secondary palette — "navy"
+   ------------------------------------------------------------------ */
+:root[data-theme="navy"] {
+  --bg-canvas: #0B1726;      /* deep midnight navy */
+  --bg-surface: #132238;     /* crisp ivory-adjacent card surface */
+  --bg-elevated: #0F1D30;
+
+  --ink-primary: #F5F1EA;    /* ivory body text */
+  --ink-heading: #FDECEF;    /* soft rose wash for display headings */
+  --ink-muted: #B9C4D6;
+
+  --accent-gold: #C9A227;    /* gold hairlines (lighter on navy) */
+  --accent-gold-decor: #B88E1A;
+
+  --border-color: rgba(201, 162, 39, 0.45);
+  --border-color-soft: rgba(201, 162, 39, 0.2);
+  --shadow-inner: inset 0 0 0 1px rgba(201, 162, 39, 0.25);
+  --focus-ring: 0 0 0 3px rgba(201, 162, 39, 0.5);
+}
+
+/* ----------------------------------------------------------------
+   Fluid type scale (clamp)
+   ------------------------------------------------------------------ */
+:root {
+  --fs-display: clamp(2.25rem, 5vw + 0.5rem, 4.5rem);      /* hero / page titles */
+  --fs-section: clamp(1.5rem, 3vw + 0.25rem, 2.25rem);     /* section headings */
+  --fs-title: clamp(1.25rem, 2.5vw + 0.1rem, 1.75rem);     /* card titles */
+  --fs-body: clamp(1rem, 1.2vw + 0.5rem, 1.125rem);        /* body prose */
+  --fs-small: clamp(0.875rem, 1vw + 0.3rem, 1rem);         /* captions / meta */
+  --fs-xs: 0.8rem;                                         /* fine print */
+  --fs-letter: clamp(1rem, 1.1vw + 0.55rem, 1.15rem);      /* letter body */
+}
