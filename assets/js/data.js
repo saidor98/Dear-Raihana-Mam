@@ -3,7 +3,7 @@
    All copy for 8 pages + gallery metadata.
    Preserve every Bengali and English word verbatim.
    ------------------------------------------------------------------ */
-const DATA = {
+window.DATA = {
   site: {
     title: "Dear Raihana Mam ❤️ — A Special Tribute From Your Student",
     author: "Zihad",
@@ -189,6 +189,8 @@ const DATA = {
     attribution: "Made with Respect & Gratitude — By Zihad",
   },
 };
+
+const DATA = window.DATA;
 
 /* Freeze to enforce single source of truth */
 Object.freeze(DATA);
