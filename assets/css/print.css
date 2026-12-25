@@ -1,6 +1,6 @@
 /*! ----------------------------------------------------------------
-   Dear Raihana Mam — Print
-   Hides nav/controls, formats clean paginated pages
+   Dear Raihana Mam — Print Styles
+   Hides nav/controls, formats clean paginated tribute pages
    ------------------------------------------------------------------ */
 @media print {
   * {
@@ -10,7 +10,6 @@
     text-shadow: none !important;
   }
 
-  /* Hide UI controls on print */
   .site-header,
   .site-drawer,
   .drawer-backdrop,
@@ -19,8 +18,7 @@
   .theme-toggle,
   .lightbox,
   .scroll-progress,
-  .no-print,
-  .print-only {
+  .no-print {
     display: none !important;
   }
 
@@ -28,37 +26,33 @@
     background: #fff !important;
     color: #000 !important;
     font-size: 11pt;
-    line-height: 1.5;
+    line-height: 1.55;
   }
 
-  .container {
+  .container,
+  .container--narrow {
     max-width: 100%;
     padding: 0;
   }
 
-  /* Keep page titles & headings dark */
+  .section {
+    padding: 1.2rem 0;
+  }
+
   h1, h2, h3, h4, .page-title, .section-title {
     color: #000 !important;
     page-break-after: avoid;
   }
 
-  a[href]::after {
-    content: " (" attr(href) ")";
-    font-size: 0.75rem;
-    color: #666;
-    text-decoration: none;
-  }
-
-  /* Section pages each start on a new page */
   section[id] {
     page-break-before: always;
     page-break-after: avoid;
   }
+
   section[id]:first-of-type {
     page-break-before: auto;
   }
 
-  /* Image handling */
   img {
     page-break-inside: avoid;
     max-width: 100% !important;
@@ -67,31 +61,17 @@
   .gallery {
     display: grid !important;
     grid-template-columns: repeat(2, 1fr) !important;
-    gap: 0.5rem !important;
+    gap: 0.75rem !important;
   }
 
-  .gallery figure {
+  .gallery-card,
+  .editorial-card,
+  .poem-card,
+  .quote-card,
+  .portrait-frame,
+  .feature-frame {
     border: 1px solid #999 !important;
-    aspect-ratio: 4 / 5 !important;
     page-break-inside: avoid;
-  }
-
-  .quote-card {
-    border: 1px solid #999 !important;
-    border-left: 4px solid #000 !important;
-    page-break-inside: avoid;
-    background: #fff !important;
-    color: #000 !important;
-  }
-
-  .quote-card p,
-  .quote-card .cite {
-    color: #000 !important;
-  }
-
-  /* Remove decorative gradients/hairlines */
-  .section-title::after {
-    display: none !important;
   }
 
   .botanical-divider,
@@ -99,13 +79,8 @@
     display: none !important;
   }
 
-  .page-subtitle {
-    color: #333 !important;
-  }
-
-  /* Signature / attribution keep together */
-  .signature,
-  .attribution {
+  .signature-block,
+  .site-footer {
     page-break-inside: avoid;
   }
 }

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="color-scheme" content="light">
+  <meta name="color-scheme" content="light dark">
 
   <title>Dear Raihana Mam ❤️ — A Special Tribute From Your Student</title>
 
@@ -15,6 +15,7 @@
   <meta property="og:description" content="A soft floral tribute website dedicated to Raihana Mam — created with respect, gratitude and love by her student Zihad.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://saidor98.github.io/Dear-Raihana-Mam/">
+  <meta property="og:image" content="https://saidor98.github.io/Dear-Raihana-Mam/assets/img/raihana-03.jpeg">
   <meta property="og:locale" content="bn_BD">
   <meta property="og:site_name" content="Dear Raihana Mam">
 
@@ -22,6 +23,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Dear Raihana Mam ❤️ — A Special Tribute From Your Student">
   <meta name="twitter:description" content="A soft floral tribute website dedicated to Raihana Mam — created with respect, gratitude and love by her student Zihad.">
+  <meta name="twitter:image" content="https://saidor98.github.io/Dear-Raihana-Mam/assets/img/raihana-03.jpeg">
 
   <!-- JSON-LD WebPage -->
   <script type="application/ld+json">
@@ -53,8 +55,7 @@
   (function(){
     var key="dear-rahana-theme", attr="data-theme", el=document.documentElement;
     try{var s=localStorage.getItem(key);}catch(e){var s=null;}
-    var m=window.matchMedia("(prefers-color-scheme: dark)").matches;
-    el.setAttribute(attr, s || (m?"navy":"blush"));
+    el.setAttribute(attr, (s==="navy"||s==="blush") ? s : "blush");
   })();
   </script>
 
@@ -65,16 +66,7 @@
   <link rel="stylesheet" href="assets/css/tokens.css">
   <link rel="stylesheet" href="assets/css/base.css">
   <link rel="stylesheet" href="assets/css/components.css">
-  <link rel="stylesheet" href="assets/css/print.css">
-
-  <noscript><link rel="stylesheet" href="assets/css/print.css" media="print"></noscript>
-
-  <style>
-    /* Critical above-the-fold styles to prevent FOUC */
-    body{visibility:visible}
-    .reveal-target{opacity:0;transform:translatey(18px);transition:opacity 700ms var(--ease-soft),transform 700ms var(--ease-soft)}
-    .reveal-target.is-visible{opacity:1;transform:none}
-  </style>
+  <link rel="stylesheet" href="assets/css/print.css" media="print">
 </head>
 <body>
 
@@ -85,33 +77,33 @@
   <header class="site-header">
     <div class="header-inner">
       <a href="#welcome" class="site-brand" aria-label="Dear Raihana Mam — Home">
-        <span class="site-mark" aria-hidden="true"></span>
+        <span class="site-mark" aria-hidden="true">♥</span>
         <span>Dear Raihana Mam</span>
       </a>
 
-      <button class="mobile-menu-btn" aria-expanded="false" aria-controls="site-drawer" aria-label="মেনু খুলুন — Open menu">
-        <span></span><span></span><span></span>
-      </button>
-
-      <nav class="nav-links" aria-label="Primary navigation">
-        <a href="#welcome">স্বাগত</a>
-        <a href="#letter">মনের কথা</a>
-        <a href="#gallery">স্মৃতির অ্যালবাম</a>
-        <a href="#social-science">প্রিয় বিষয়</a>
-        <a href="#poem">কবিতা</a>
-        <a href="#gratitude">কৃতজ্ঞতা</a>
-        <a href="#quotes">বিশেষ উক্তি</a>
-        <a href="#closing">শেষ পৃষ্ঠা</a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="#welcome">স্বাগত</a></li>
+          <li><a href="#letter">মনের কথা</a></li>
+          <li><a href="#gallery">স্মৃতির অ্যালবাম</a></li>
+          <li><a href="#social-science">প্রিয় বিষয়</a></li>
+          <li><a href="#poem">কবিতা</a></li>
+          <li><a href="#gratitude">কৃতজ্ঞতা</a></li>
+          <li><a href="#quotes">বিশেষ উক্তি</a></li>
+          <li><a href="#closing">শেষ পৃষ্ঠা</a></li>
+        </ul>
       </nav>
 
       <div class="header-actions">
-        <button class="icon-btn theme-toggle" data-action="toggle-theme" aria-pressed="false">
+        <button class="icon-btn theme-toggle" type="button" data-action="toggle-theme" aria-pressed="false" aria-label="থিম পরিবর্তন করুন — Toggle theme">
           <span data-theme-icon="blush" aria-hidden="true">☀️</span>
           <span data-theme-icon="navy" aria-hidden="true" style="display:none">🌙</span>
         </button>
-        <button class="icon-btn print-btn" aria-label="প্রিন্ট / PDF হিসেবে সংরক্ষণ করুন — Print or Save as PDF" title="Print / Save as PDF">
+        <button class="icon-btn print-btn" type="button" aria-label="প্রিন্ট বা PDF হিসেবে সংরক্ষণ করুন — Print or Save as PDF" title="Print / Save as PDF">
           <span aria-hidden="true">🖨️</span>
-          <span class="sr-only">Print / Save as PDF</span>
+        </button>
+        <button class="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="site-drawer" aria-label="মেনু খুলুন — Open menu">
+          <span></span><span></span><span></span>
         </button>
       </div>
     </div>
@@ -119,308 +111,343 @@
 
   <!-- Mobile drawer -->
   <div class="drawer-backdrop" aria-hidden="true"></div>
-  <nav class="site-drawer" id="site-drawer" inert>
+  <nav class="site-drawer" id="site-drawer" aria-label="মোবাইল মেনু — Mobile navigation" inert>
     <div class="drawer-header">
-      <span class="sr-only">ড্রয়ার মেনু</span>
-      <button class="drawer-close" aria-label="মেনু বন্ধ করুন — Close menu" aria-hidden="true">✕</button>
+      <span class="drawer-title">Dear Raihana Mam ♥</span>
+      <button class="drawer-close" type="button" aria-label="মেনু বন্ধ করুন — Close menu">✕</button>
     </div>
     <ul class="drawer-nav">
-      <li><a href="#welcome">স্বাগত</a></li>
-      <li><a href="#letter">মনের কথা</a></li>
-      <li><a href="#gallery">স্মৃতির অ্যালবাম</a></li>
-      <li><a href="#social-science">প্রিয় বিষয়</a></li>
-      <li><a href="#poem">কবিতা</a></li>
-      <li><a href="#gratitude">কৃতজ্ঞতা</a></li>
-      <li><a href="#quotes">বিশেষ উক্তি</a></li>
-      <li><a href="#closing">শেষ পৃষ্ঠা</a></li>
+      <li><a href="#welcome">স্বাগত — Welcome</a></li>
+      <li><a href="#letter">মনের কথা — Letter</a></li>
+      <li><a href="#gallery">স্মৃতির অ্যালবাম — Gallery</a></li>
+      <li><a href="#social-science">প্রিয় বিষয় — Social Science</a></li>
+      <li><a href="#poem">কবিতা — Poem</a></li>
+      <li><a href="#gratitude">কৃতজ্ঞতা — Thank You</a></li>
+      <li><a href="#quotes">বিশেষ উক্তি — Quotes</a></li>
+      <li><a href="#closing">শেষ পৃষ্ঠা — Closing</a></li>
     </ul>
     <div class="drawer-divider" aria-hidden="true"></div>
     <div class="drawer-actions">
-      <button class="btn btn--ghost theme-toggle" data-action="toggle-theme" style="width:100%;justify-content:flex-start;padding:var(--space-3) 0;">
-        <span data-theme-icon="blush" aria-hidden="true" style="margin-right:var(--space-2)">☀️</span>
-        <span data-theme-icon="navy" aria-hidden="true" style="margin-right:var(--space-2);display:none">🌙</span>
-        থিম পরিবর্তন — Toggle Theme
+      <button class="drawer-action-btn" type="button" data-action="toggle-theme" aria-pressed="false">
+        <span data-theme-icon="blush" aria-hidden="true">☀️</span>
+        <span data-theme-icon="navy" aria-hidden="true" style="display:none">🌙</span>
+        <span>থিম পরিবর্তন — Toggle Theme</span>
       </button>
-      <button class="btn btn--ghost print-btn" style="width:100%;justify-content:flex-start;padding:var(--space-3) 0;" aria-label="প্রিন্ট / PDF হিসেবে সংরক্ষণ করুন">
-        <span aria-hidden="true" style="margin-right:var(--space-2)">🖨️</span>
-        প্রিন্ট / PDF — Print / Save as PDF
+      <button class="drawer-action-btn print-btn" type="button">
+        <span aria-hidden="true">🖨️</span>
+        <span>প্রিন্ট / PDF — Save as PDF</span>
       </button>
     </div>
   </nav>
 
   <main>
 
-    <!-- 1. Welcome -->
-    <section id="welcome" class="section reveal" aria-labelledby="welcome-title">
+    <!-- 01. Welcome / Hero -->
+    <section id="welcome" class="hero reveal" aria-labelledby="welcome-title">
       <div class="container">
-        <header class="page-header">
-          <p class="page-subtitle en">A Special Tribute From Your Student</p>
-          <h1 id="welcome-title" class="page-title bn-title" style="font-family:var(--font-heading);">Dear Raihana Mam ❤️</h1>
-          <hr class="divider divider--gold" aria-hidden="true">
-        </header>
-
-        <div class="lead bn" style="text-align:center;max-width:68ch;margin-left:auto;margin-right:auto;margin-bottom:var(--space-10);">
-          কিছু মানুষ জীবনে আসেন, যাঁদের পরিচয় শুধু একটি সম্পর্কের মধ্যে সীমাবদ্ধ থাকে না। তাঁরা হয়ে ওঠেন শ্রদ্ধা, স্নেহ, ভালোবাসা ও অনুপ্রেরণার এক বিশেষ আশ্রয়।
-        </div>
-        <p class="bn" style="text-align:center;color:var(--ink-muted);max-width:62ch;margin-left:auto;margin-right:auto;">
-          এই ছোট্ট আয়োজনটি আমার জীবনের তেমনই একজন বিশেষ মানুষের জন্য।
-        </p>
-
-        <div class="botanical-divider" aria-hidden="true">
-          <svg viewBox="0 0 400 60" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="divider-title">
-            <title id="divider-title">সোনালি ফুলের ডিভাইডার</title>
-            <path d="M20 30 Q40 10 60 30 T100 30 T140 30 T180 30 T220 30 T260 30 T300 30 T340 30 T380 30" fill="none" stroke="var(--accent-gold-decor)" stroke-width="2" stroke-linecap="round"/>
-            <circle cx="200" cy="30" r="4" fill="var(--accent-gold)"/>
-          </svg>
-        </div>
-
-        <div style="display:flex;flex-direction:column;gap:var(--space-3);align-items:center;">
-          <a href="#letter" class="btn btn--primary" style="min-height:48px;">পড়ুন চিঠিটি — Read the Letter</a>
-          <a href="#gallery" class="btn btn--ghost" style="min-height:48px;">দেখুন গ্যালারি — View Gallery</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- 2. Letter -->
-    <section id="letter" class="section section--tight reveal" aria-labelledby="letter-title">
-      <div class="container">
-        <div style="max-width:760px;margin-left:auto;margin-right:auto;">
-          <header class="page-header" style="text-align:left;margin-bottom:var(--space-10);">
-            <p class="page-subtitle en">A Letter From My Heart</p>
-            <h2 id="letter-title" class="section-title bn-title">মনের কথা</h2>
-            <hr class="divider divider--gold" aria-hidden="true" style="margin-left:0;">
-          </header>
-
-          <div class="letter-sheet" style="background:var(--bg-surface);border:1px solid var(--border-color);border-radius:var(--radius-lg);padding:var(--space-10) var(--space-10) var(--space-12);box-shadow:var(--shadow-inner);margin-bottom:var(--space-8);">
-            <p class="bn" style="font-size:var(--fs-letter);margin-bottom:var(--space-6);"><span style="display:inline-block;width:1.6em;height:1.6em;background:var(--accent-gold-decor);color:#fff;border-radius:50%;font-size:0.75rem;line-height:1.6em;text-align:center;margin-right:var(--space-3);vertical-align:middle;font-weight:700;">❤</span>প্রিয় রায়হানা ম্যাম, আপনার প্রতি রইল আমার অফুরন্ত শ্রদ্ধা ও ভালোবাসা।</p>
-
-            <p class="bn letter-body">মায়ের পর জীবনে কিছু মানুষ আসেন, যারা সম্পর্কের না হলেও হৃদয়ের খুব কাছের হয়ে ওঠেন। তাঁদের স্নেহ, মমতা ও ভালোবাসা কখনো কখনো মায়ের অভাবকেও কিছুটা পূরণ করে দেয়। আমার জীবনে আপনি তেমনই একজন মানুষ।</p>
-
-            <p class="bn letter-body">ম্যাম, পৃথিবীতে অনেক শিক্ষক আছেন। কেউ বইয়ের পাঠ শেখান, কেউ জীবনের পথ চিনতে সাহায্য করেন। কিন্তু কিছু শিক্ষক আছেন, যারা শিক্ষার্থীর পড়াশোনার পাশাপাশি তার ভালো থাকা, তার স্বপ্ন এবং তার ভবিষ্যৎ নিয়েও ভাবেন। আপনার মধ্যে আমি সেই মানুষটিকেই খুঁজে পেয়েছি।</p>
-
-            <p class="bn letter-body">আপনি যখন আমার পড়াশোনার খোঁজ নেন, ভালো-মন্দ জানতে চান কিংবা কোনো বিষয়ে পরামর্শ দেন, তখন মনে হয়—আমারও এমন একজন মানুষ আছেন, যিনি আমাকে নিজের সন্তানের মতো ভাবেন। হয়তো সবসময় মুখে বলা হয়ে ওঠে না, কিন্তু আপনার প্রতি আমার শ্রদ্ধা ও কৃতজ্ঞতা অনেক গভীর।</p>
-
-            <p class="bn letter-body">আমার জীবনে মায়ের স্থান সবসময় সবার ওপরে। আর সেই মায়ের পর যাঁর স্নেহ, মমতা ও আন্তরিকতা আমাকে বিশেষভাবে স্পর্শ করেছে, তিনি আপনি।</p>
-
-            <p class="bn letter-body">ম্যাম, আমি জানি না ভবিষ্যতে কতদূর যেতে পারব। তবে জীবনের যেখানেই থাকি না কেন, আপনার শেখানো ভালো কথা, আপনার উপদেশ এবং আপনার স্নেহের কথা মনে রাখব। আপনার কাছে আমার কোনো বড় চাওয়া নেই। শুধু চাই, আপনি সবসময় ভালো থাকুন, সুস্থ থাকুন এবং আপনার মুখের সুন্দর হাসিটা অটুট থাকুক।</p>
-
-            <p class="bn letter-body">এই ওয়েবসাইটটি হয়তো খুব বড় কোনো উপহার নয়। কিন্তু এর প্রতিটি লেখা, প্রতিটি ছবি ও প্রতিটি পাতায় মিশে আছে একজন শিক্ষার্থীর আন্তরিক শ্রদ্ধা ও কৃতজ্ঞতা। আপনি শুধু আমার একজন প্রিয় শিক্ষিকা নন, আপনি আমার জীবনের মায়ের পর আরেকজন মমতার আশ্রয়। অনেক শ্রদ্ধা, ভালোবাসা ও দোয়া রইল আপনার জন্য।</p>
-
-            <div class="signature" style="margin-top:var(--space-8);text-align:right;">
-              <p class="bn" style="font-size:var(--fs-small);font-weight:600;color:var(--ink-heading);">— আপনার স্নেহের ছাত্র, জিহাদ ❤️</p>
+        <div class="hero-grid">
+          <div class="hero-content">
+            <span class="hero-badge en">A Special Tribute From Your Student</span>
+            <h1 id="welcome-title" class="hero-title">Dear Raihana Mam ❤️</h1>
+            <p class="hero-lead bn">
+              কিছু মানুষ জীবনে আসেন, যাঁদের পরিচয় শুধু একটি সম্পর্কের মধ্যে সীমাবদ্ধ থাকে না। তাঁরা হয়ে ওঠেন শ্রদ্ধা, স্নেহ, ভালোবাসা ও অনুপ্রেরণার এক বিশেষ আশ্রয়।
+            </p>
+            <p class="hero-sub bn">
+              এই ছোট্ট আয়োজনটি আমার জীবনের তেমনই একজন বিশেষ মানুষের জন্য।
+            </p>
+            <div class="hero-actions">
+              <a href="#letter" class="btn btn--primary">পড়ুন চিঠিটি — Read the Letter</a>
+              <a href="#gallery" class="btn btn--secondary">দেখুন গ্যালারি — View Gallery</a>
             </div>
           </div>
 
-          <div style="text-align:center;">
-            <a href="#gallery" class="btn btn--ghost">গ্যালারিতে যান → View Gallery</a>
+          <div class="hero-media">
+            <figure class="portrait-frame">
+              <div class="portrait-frame-inner">
+                <img
+                  src="assets/img/raihana-03.jpeg"
+                  alt="সাগরপাড়ে গোলাপি হিজাব ও নিকাব পরিহিত রায়হানা ম্যামের পোর্ট্রেট"
+                  width="400"
+                  height="500"
+                  decoding="async"
+                  fetchpriority="high"
+                  onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22500%22 viewBox=%220 0 400 500%22%3E%3Crect width=%22400%22 height=%22500%22 fill=%22%23FCE8ED%22 rx=%2216%22/%3E%3Ctext x=%22200%22 y=%22260%22 font-family=%22Georgia,serif%22 font-size=%2248%22 fill=%22%23831B43%22 text-anchor=%22middle%22%3E♥%3C/text%3E%3C/svg%3E';"
+                >
+              </div>
+            </figure>
           </div>
+        </div>
+
+        <div class="botanical-divider" aria-hidden="true">
+          <svg viewBox="0 0 320 36" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 18 H128 M192 18 H304" stroke="#C6A15B" stroke-width="1.2" stroke-linecap="round" opacity="0.7"/>
+            <path d="M160 6 C164 12, 168 15, 172 18 C168 21, 164 24, 160 30 C156 24, 152 21, 148 18 C152 15, 156 12, 160 6 Z" fill="#D94C79" opacity="0.85"/>
+            <circle cx="138" cy="18" r="2.2" fill="#C6A15B"/>
+            <circle cx="182" cy="18" r="2.2" fill="#C6A15B"/>
+          </svg>
         </div>
       </div>
     </section>
 
-    <!-- 3. Gallery -->
+    <!-- 02. Letter -->
+    <section id="letter" class="section section--alt reveal" aria-labelledby="letter-title">
+      <div class="container container--narrow">
+        <header class="page-header page-header--left">
+          <p class="page-subtitle en">A Letter From My Heart</p>
+          <h2 id="letter-title" class="section-title bn-title">মনের কথা</h2>
+          <hr class="divider--gold" aria-hidden="true">
+        </header>
+
+        <article class="editorial-card">
+          <p class="letter-salutation bn">
+            <span class="letter-seal" aria-hidden="true">❤</span>
+            <span>প্রিয় রায়হানা ম্যাম, আপনার প্রতি রইল আমার অফুরন্ত শ্রদ্ধা ও ভালোবাসা।</span>
+          </p>
+
+          <p class="bn letter-body">মায়ের পর জীবনে কিছু মানুষ আসেন, যারা সম্পর্কের না হলেও হৃদয়ের খুব কাছের হয়ে ওঠেন। তাঁদের স্নেহ, মমতা ও ভালোবাসা কখনো কখনো মায়ের অভাবকেও কিছুটা পূরণ করে দেয়। আমার জীবনে আপনি তেমনই একজন মানুষ।</p>
+
+          <p class="bn letter-body">ম্যাম, পৃথিবীতে অনেক শিক্ষক আছেন। কেউ বইয়ের পাঠ শেখান, কেউ জীবনের পথ চিনতে সাহায্য করেন। কিন্তু কিছু শিক্ষক আছেন, যারা শিক্ষার্থীর পড়াশোনার পাশাপাশি তার ভালো থাকা, তার স্বপ্ন এবং তার ভবিষ্যৎ নিয়েও ভাবেন। আপনার মধ্যে আমি সেই মানুষটিকেই খুঁজে পেয়েছি।</p>
+
+          <p class="bn letter-body">আপনি যখন আমার পড়াশোনার খোঁজ নেন, ভালো-মন্দ জানতে চান কিংবা কোনো বিষয়ে পরামর্শ দেন, তখন মনে হয়—আমারও এমন একজন মানুষ আছেন, যিনি আমাকে নিজের সন্তানের মতো ভাবেন। হয়তো সবসময় মুখে বলা হয়ে ওঠে না, কিন্তু আপনার প্রতি আমার শ্রদ্ধা ও কৃতজ্ঞতা অনেক গভীর।</p>
+
+          <p class="bn letter-body">আমার জীবনে মায়ের স্থান সবসময় সবার ওপরে। আর সেই মায়ের পর যাঁর স্নেহ, মমতা ও আন্তরিকতা আমাকে বিশেষভাবে স্পর্শ করেছে, তিনি আপনি।</p>
+
+          <p class="bn letter-body">ম্যাম, আমি জানি না ভবিষ্যতে কতদূর যেতে পারব। তবে জীবনের যেখানেই থাকি না কেন, আপনার শেখানো ভালো কথা, আপনার উপদেশ এবং আপনার স্নেহের কথা মনে রাখব। আপনার কাছে আমার কোনো বড় চাওয়া নেই। শুধু চাই, আপনি সবসময় ভালো থাকুন, সুস্থ থাকুন এবং আপনার মুখের সুন্দর হাসিটা অটুট থাকুক।</p>
+
+          <p class="bn letter-body">এই ওয়েবসাইটটি হয়তো খুব বড় কোনো উপহার নয়। কিন্তু এর প্রতিটি লেখা, প্রতিটি ছবি ও প্রতিটি পাতায় মিশে আছে একজন শিক্ষার্থীর আন্তরিক শ্রদ্ধা ও কৃতজ্ঞতা। আপনি শুধু আমার একজন প্রিয় শিক্ষিকা নন, আপনি আমার জীবনের মায়ের পর আরেকজন মমতার আশ্রয়। অনেক শ্রদ্ধা, ভালোবাসা ও দোয়া রইল আপনার জন্য।</p>
+
+          <div class="signature-block bn">
+            — আপনার স্নেহের ছাত্র, জিহাদ ❤️
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 03. Gallery -->
     <section id="gallery" class="section reveal" aria-labelledby="gallery-title">
       <div class="container">
         <header class="page-header">
           <p class="page-subtitle en">Beautiful Memories</p>
           <h2 id="gallery-title" class="section-title bn-title">স্মৃতির অ্যালবাম</h2>
-          <p class="caption muted" style="margin-top:var(--space-3);">কদমতলা কলেজ শিক্ষা সফর ২০২৬ — কুয়াকাটা এবং কিছু ব্যক্তিগত মুহূর্ত।</p>
-          <hr class="divider divider--gold" aria-hidden="true">
+          <p class="caption bn">কদমতলা কলেজ শিক্ষা সফর ২০২৬ — কুয়াকাটা এবং কিছু ব্যক্তিগত মুহূর্ত।</p>
+          <hr class="divider--gold" aria-hidden="true">
         </header>
 
         <div class="gallery" aria-label="স্মৃতির চিত্রগ্রহ — Photo gallery of memories"></div>
 
-        <p class="caption muted" style="margin-top:var(--space-6);text-align:center;">ESC · arrow keys · ছবিতে ক্লিক করুন · backdrop-এ ক্লিক করুন ক্লোজ করতে</p>
+        <p class="caption muted" style="margin-top:var(--space-6);text-align:center;">
+          বিস্তারিত দেখতে ছবিতে ক্লিক করুন · Tap any photo to view full screen
+        </p>
       </div>
     </section>
 
-    <!-- 4. Social Science -->
-    <section id="social-science" class="section section--tight reveal" aria-labelledby="ss-title">
+    <!-- 04. Social Science -->
+    <section id="social-science" class="section section--alt reveal" aria-labelledby="ss-title">
       <div class="container">
-        <div style="display:grid;grid-template-columns:1fr;gap:var(--space-10);">
-          <div class="reveal-target">
-            <h2 id="ss-title" class="section-title bn-title">প্রিয় विषय — Social Science</h2>
-            <p class="caption muted" style="font-weight:600;letter-spacing:0.05em;text-transform:uppercase;">A Subject, A Teacher, A Beautiful Inspiration ❤️</p>
-            <hr class="divider divider--gold" aria-hidden="true">
+        <div class="split-grid">
+          <div>
+            <header class="page-header page-header--left">
+              <p class="page-subtitle en">A Subject, A Teacher, A Beautiful Inspiration ❤️</p>
+              <h2 id="ss-title" class="section-title bn-title">প্রিয় বিষয় — Social Science</h2>
+              <hr class="divider--gold" aria-hidden="true">
+            </header>
+
             <p class="bn letter-body">সমাজবিজ্ঞান আমার কাছে শুধু একটি পাঠ্যবিষয় নয়; এটি মানুষকে জানতে, সমাজকে বুঝতে এবং মানবিক হতে শেখার একটি সুন্দর মাধ্যম। এই বিষয়টির প্রতি আমার আগ্রহ আরও গভীর হয়েছে একজন বিশেষ শিক্ষকের হাত ধরে। তাঁর পড়ানোর ধরন, বোঝানোর আন্তরিকতা এবং শিক্ষার্থীদের প্রতি দায়িত্ববোধ আমাকে প্রতিনিয়ত অনুপ্রাণিত করে।</p>
+
             <p class="bn letter-body">একজন ভালো শিক্ষক শুধু বইয়ের পাতায় সীমাবদ্ধ থাকেন না; তিনি শিক্ষার্থীর চিন্তাভাবনা, মনন ও জীবনবোধ গড়ে তোলেও ভূমিকা রাখেন। রায়হানা ম্যাম, আপনার কাছ থেকে আমি শুধু সমাজবিজ্ঞানের পাঠই শিখনি, শিখেছি মানুষের প্রতি সহমর্মিতা, দায়িত্ববোধ এবং সুন্দরভাবে জীবনকে দেখার দৃষ্টিভঙ্গি।</p>
+
             <p class="bn letter-body">আপনার প্রতিটি ক্লাস, প্রতিটি উপদেশ এবং প্রতিটি উৎসাহ আমার কাছে অনুপ্রেরণার অংশ হয়ে থাকবে। হয়তো একদিন পড়াশোনার অধ্যায় শেষ হবে, কিন্তু আপনার কাছ থেকে পাওয়া শিক্ষাগুলো আমার জীবনের প্রতিটি অধ্যায়ে পথ দেখাবে। একটি বিষয় আমাকে জ্ঞান দিয়েছে, আর একজন শিক্ষক সেই জ্ঞানকে ভালোবাসতে শিখিয়েছেন।</p>
-            <p style="text-align:right;margin-top:var(--space-6);"><span class="bn" style="font-weight:600;color:var(--ink-heading);">শ্রদ্ধা ও কৃতজ্ঞতায়, আপনার স্নেহের ছাত্র, জিহাদ ❤️</span></p>
+
+            <div class="signature-block bn">
+              শ্রদ্ধা ও কৃতজ্ঞতায়, আপনার স্নেহের ছাত্র, জিহাদ ❤️
+            </div>
           </div>
-          <div class="reveal-target" style="display:flex;flex-direction:column;gap:var(--space-6);justify-content:center;">
-            <figure style="border:1px solid var(--border-color);border-radius:var(--radius-lg);overflow:hidden;background:var(--bg-surface);aspect-ratio:4/5;">
-              <img src="assets/img/raihana-01.jpeg" alt="রায়হানা ম্যামের পোর্ট্রেট — Portrait of Raihana Mam" width="400" height="500" loading="lazy" decoding="async" class="portrait" style="width:100%;height:100%;object-fit:cover;object-position:top center;display:block;" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22500%22 viewBox=%220 0 400 500%22%3E%3Crect width=%22400%22 height=%22500%22 fill=%22rgba(184,142,26,0.10)%22 stroke=%22rgba(184,142,26,0.35)%22 stroke-width=%222%22 rx=%2212%22/%3E%3Ctext x=%22200%22 y=%22260%22 font-family=%22Georgia,serif%22 font-size=%2240%22 fill=%22rgba(184,142,26,0.45)%22 text-anchor=%22middle%22%3EZ%3C/text%3E%3C/svg%3E';this.alt='ফলাফল পাওয়া যায়নি (illustration);'">
-            </figure>
-            <p class="caption muted" style="text-align:center;">শিক্ষা সফর-২০২৬ — কদমতলা কলেজ, কুয়াকাটা</p>
-          </div>
+
+          <figure class="feature-figure">
+            <div class="feature-frame">
+              <img
+                src="assets/img/raihana-05.jpeg"
+                alt="কুয়াকাটা শিক্ষা সফর ২০২৬-এ রায়হানা ম্যাম ও শিক্ষার্থী জিহাদ"
+                width="340"
+                height="425"
+                loading="lazy"
+                decoding="async"
+                onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22340%22 height=%22425%22 viewBox=%220 0 340 425%22%3E%3Crect width=%22340%22 height=%22425%22 fill=%22%23FCE8ED%22 rx=%2216%22/%3E%3Ctext x=%22170%22 y=%22220%22 font-family=%22Georgia,serif%22 font-size=%2240%22 fill=%22%23831B43%22 text-anchor=%22middle%22%3E♥%3C/text%3E%3C/svg%3E';"
+              >
+            </div>
+            <figcaption class="caption bn" style="text-align:center;">
+              শিক্ষা সফর-২০২৬ — কদমতলা কলেজ, কুয়াকাটা
+            </figcaption>
+          </figure>
         </div>
       </div>
     </section>
 
-    <!-- 5. Poem -->
-    <section id="poem" class="section section--tight reveal" aria-labelledby="poem-title">
-      <div class="container">
-        <div style="max-width:760px;margin-left:auto;margin-right:auto;">
-          <header class="page-header" style="text-align:center;margin-bottom:var(--space-10);">
-            <p class="page-subtitle en">After Mother, Like a Mother</p>
-            <h2 id="poem-title" class="section-title bn-title" style="text-align:center;">কবিতা — মায়ের পর, মায়ের মতো</h2>
-            <p class="caption muted" style="text-align:center;">রায়হানা ম্যামকে উৎসর্গ — Dedicated to Raihana Mam</p>
-            <hr class="divider divider--gold" aria-hidden="true">
-          </header>
-
-          <div class="poem-card" style="background:var(--bg-surface);border:1px solid var(--border-color);border-radius:var(--radius-lg);padding:var(--space-10) var(--space-10) var(--space-12);box-shadow:var(--shadow-inner);">
-            <div class="stanzas bn" style="line-height:1.9;white-space:pre-wrap;font-family:var(--font-body-bn);font-size:var(--fs-letter);">
-              সব শিক্ষকই শেখান শুধু বইয়ের ভাষা, কেউ বা জাগিয়ে তোলেন নতুন করে আশা। কেউ শেখান জীবনের কঠিন পথের দিশা, কেউ হয়ে থাকেন হৃদয়ে ভালোবাসার নিশা। তেমনই একজন মানুষ আপনি, রায়হানা ম্যাম, আপনার স্নেহে মুছে যায় মনের যত গ্লানি-ঘাম।
-
-              আপনার কথায় খুঁজে পাই সাহসের আলো, আপনার মতো মানুষ পাওয়া সত্যিই ভাগ্যের ভালো। শ্রেণিকক্ষে পাঠগুলো আজও মনে রয়, আপনার বলা প্রতিটি কথা হৃদয়ে জায়গা পায়। শুধু পড়ার মধ্যে নয়, জীবনের প্রতিটি ক্ষণে, আপনার শিক্ষা পথ দেখাবে আমার চলার পানে।
-
-              মায়ের মতো স্নেহ দিয়ে নেন যখন খোঁজ, আপনার সেই আন্তরিকতায় মুছে যায় সব বোঝ। সম্পর্ক না থাকলেও আপন হওয়া যায়, কিছু মানুষ মমতা দিয়ে হৃদয় ছুঁয়ে যায়। হয়তো একদিন শেষ হবে পড়াশোনার এই বেলা, থাকবে না আর প্রতিদিন দেখা হওয়ার সেই মেলা।
-
-              তবুও আপনার শেখানো কথাগুলো রবে, জীবনের প্রতিটি বাঁকে স্মৃতি হয়ে জাগবে। আপনার জন্য প্রার্থনা করি প্রতিটি দিন-রাতে, সুখের আলো ছড়িয়ে পড়ুক আপনার জীবনপথে। হাসি থাকুক মুখে আপনার, শান্তি থাকুক প্রাণে, সুস্থ থাকুন, ভালো থাকুন—দোয়া করি মনে।
-
-              আপনি শুধু শিক্ষক নন, অনুপ্রেরণার নাম, শ্রদ্ধার আসনে থাকবেন চিরকাল, প্রিয় রায়হানা ম্যাম।
-            </div>
-            <p style="text-align:right;margin-top:var(--space-6);"><span class="bn" style="font-weight:600;color:var(--ink-heading);">— আপনার স্নেহের ছাত্র, জিহাদ ❤️</span></p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 6. Gratitude -->
-    <section id="gratitude" class="section section--tight reveal" aria-labelledby="gratitude-title">
-      <div class="container">
-        <div style="max-width:760px;margin-left:auto;margin-right:auto;">
-          <header class="page-header" style="text-align:center;margin-bottom:var(--space-10);">
-            <p class="page-subtitle en">Thank You Mam ❤️</p>
-            <h2 id="gratitude-title" class="section-title bn-title" style="text-align:center;">কৃতজ্ঞতা — Thank You Mam ❤️</h2>
-            <hr class="divider divider--gold" aria-hidden="true">
-          </header>
-
-          <div class="gratitude-card" style="background:var(--bg-elevated);border:1px solid var(--border-color-soft);border-radius:var(--radius-lg);padding:var(--space-10) var(--space-10) var(--space-12);">
-            <p class="bn letter-body">জীবনে কিছু মানুষের অবদান কখনো পরিমাপ করা যায় না। তাদের দেওয়া সময়, স্নেহ, পরামর্শ ও অনুপ্রেরণা আমাদের জীবনের পথচলায় অমূল্য সম্পদ হয়ে থাকে।</p>
-            <p class="bn letter-body">রায়হানা ম্যাম, আপনার প্রতি আমার কৃতজ্ঞতা প্রকাশ করার মতো যথেষ্ট শব্দ আমার জানা নেই। আপনি যেভাবে একজন শিক্ষকের দায়িত্বের পাশাপাশি একজন আপন মানুষের মতো খোঁজ নিয়েছেন, সাহস দিয়েছেন এবং ভালো কিছু করার অনুপ্রেরণা জুগিয়েছেন, তা আমার কাছে অনেক বড় পাওনা। হয়তো আপনার কাছে এগুলো খুব সাধারণ কিছু বিষয়, কিন্তু আমার কাছে এগুলো অসাধারণ কিছু স্মৃতি।</p>
-            <p class="bn letter-body">আপনার কাছ থেকে পাওয়া শিক্ষা ও স্নেহ আমি সবসময় সম্মানের সে মনে রাখব। আল্লাহর কাছে একটাই প্রার্থনা—আপনি যেন সবসময় সুস্থ, সুন্দর ও আনন্দময় জীবন লাভ করেন। আমার জীবনের সুন্দর কিছু অধ্যায়ে আপনার অবদান শ্রদ্ধার সে লেখা থাকবে। ধন্যবাদ ম্যাম, আমার জীবনে এমন一个人 অনুপ্রেরণার মানুষ হয়ে থাকার জন্য।</p>
-
-            <div class="botanical-divider" aria-hidden="true">
-              <svg viewBox="0 0 400 60" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="divider2-title">
-                <title id="divider2-title">সোনালি ফুলের ডিভাইডার</title>
-                <path d="M20 30 Q40 10 60 30 T100 30 T140 30 T180 30 T220 30 T260 30 T300 30 T340 30 T380 30" fill="none" stroke="var(--accent-gold-decor)" stroke-width="2" stroke-linecap="round"/>
-                <circle cx="200" cy="30" r="4" fill="var(--accent-gold)"/>
-              </svg>
-            </div>
-
-            <div style="text-align:right;margin-top:var(--space-6);">
-              <p class="bn" style="font-weight:600;color:var(--ink-heading);">— আপনার স্নেহের ছাত্র, জিহাদ ❤️</p>
-            </div>
-
-            <div class="prayer-highlight" style="margin-top:var(--space-6);padding:var(--space-5);background:var(--bg-surface);border:1px solid var(--border-color-soft);border-left:4px solid var(--accent-gold);border-radius:var(--radius-md);">
-              <p class="bn" style="font-style:italic;color:var(--ink-primary);">আল্লাহ আপনাকে সুস্থ রাখুন, দীর্ঘ জীবন দান করুন এবং জীবনের প্রতিটি দিন আনন্দে ভরিয়ে দিন।</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 7. Quotes -->
-    <section id="quotes" class="section section--tight reveal" aria-labelledby="quotes-title">
-      <div class="container">
-        <header class="page-header" style="text-align:center;margin-bottom:var(--space-10);">
-          <p class="page-subtitle en">Words That Will Stay in the Heart ❤️</p>
-          <h2 id="quotes-title" class="section-title bn-title" style="text-align:center;">বিশেষ উক্তি — কিছু কথা, যা হৃদয়ে থেকে যাবে ❤️</h2>
-          <hr class="divider divider--gold" aria-hidden="true">
+    <!-- 05. Poem -->
+    <section id="poem" class="section reveal" aria-labelledby="poem-title">
+      <div class="container container--narrow">
+        <header class="page-header">
+          <p class="page-subtitle en">After Mother, Like a Mother</p>
+          <h2 id="poem-title" class="section-title bn-title">কবিতা — মায়ের পর, মায়ের মতো</h2>
+          <p class="caption bn">রায়হানা ম্যামকে উৎসর্গ — Dedicated to Raihana Mam</p>
+          <hr class="divider--gold" aria-hidden="true">
         </header>
 
-        <div class="quote-grid">
-          <div class="quote-card">
-            <p>“মায়ের পর জীবনের পথে কিছু মানুষ মমতার আরেকটি আশ্রয় হয়ে আসেন।”</p>
-            <p class="cite">— জিহাদ ❤️</p>
-          </div>
-          <div class="quote-card">
-            <p>“সব সম্পর্কের নাম হয় না, কিছু সম্পর্ক তৈরি হয় শ্রদ্ধা, স্নেহ আর বিশ্বাস দিয়ে।”</p>
-            <p class="cite">— জিহাদ ❤️</p>
-          </div>
-          <div class="quote-card">
-            <p>“একজন ভালো শিক্ষক শুধু পরীক্ষায় ভালো ফল করতে শেখান না, ভালো মানুষ হতেও অনুপ্রাণিত করেন।”</p>
-            <p class="cite">— জিহাদ ❤️</p>
-          </div>
-          <div class="quote-card">
-            <p>“কিছু মানুষের দেওয়া সাহস হয়তো কয়েক মুহূর্তের, কিন্তু সেই সাহসের স্মৃতি থেকে যায় সারাজীবন।”</p>
-            <p class="cite">— জিহাদ ❤️</p>
-          </div>
-          <div class="quote-card">
-            <p>“সময়ের সাথে অনেক কিছু বদলে যায়, কিন্তু কিছু মানুষের প্রতি শ্রদ্ধা কখনো বদলায় না।”</p>
-            <p class="cite">— জিহাদ ❤️</p>
-          </div>
-          <div class="quote-card">
-            <p>“আপনি আমার জীবনের এমন একজন মানুষ, যাদের থেকে পাওয়া শিক্ষা ও স্নেহ সবসময় মনে রাখতে চাই।”</p>
-            <p class="cite">— জিহাদ ❤️</p>
-          </div>
-        </div>
+        <article class="poem-card">
+          <div class="stanzas bn">
+            <p>সব শিক্ষকই শেখান শুধু বইয়ের ভাষা,<br>কেউ বা জাগিয়ে তোলেন নতুন করে আশা।<br>কেউ শেখান জীবনের কঠিন পথের দিশা,<br>কেউ হয়ে থাকেন হৃদয়ে ভালোবাসার নিশা।<br>তেমনই একজন মানুষ আপনি, রায়হানা ম্যাম,<br>আপনার স্নেহে মুছে যায় মনের যত গ্লানি-ঘাম।</p>
 
-        <div style="margin-top:var(--space-10);text-align:center;">
-          <p class="bn" style="font-size:var(--fs-title);font-weight:600;color:var(--ink-heading);">মায়ের পর, মায়ের মতো—আপনি আমার শ্রদ্ধা ও কৃতজ্ঞতার এক সুন্দর নাম।</p>
-        </div>
+            <p>আপনার কথায় খুঁজে পাই সাহসের আলো,<br>আপনার মতো মানুষ পাওয়া সত্যিই ভাগ্যের ভালো।<br>শ্রেণিকক্ষে পাঠগুলো আজও মনে রয়,<br>আপনার বলা প্রতিটি কথা হৃদয়ে জায়গা পায়।<br>শুধু পড়ার মধ্যে নয়, জীবনের প্রতিটি ক্ষণে,<br>আপনার শিক্ষা পথ দেখাবে আমার চলার পানে।</p>
+
+            <p>মায়ের মতো স্নেহ দিয়ে নেন যখন খোঁজ,<br>আপনার সেই আন্তরিকতায় মুছে যায় সব বোঝ।<br>সম্পর্ক না থাকলেও আপন হওয়া যায়,<br>কিছু মানুষ মমতা দিয়ে হৃদয় ছুঁয়ে যায়।<br>হয়তো একদিন শেষ হবে পড়াশোনার এই বেলা,<br>থাকবে না আর প্রতিদিন দেখা হওয়ার সেই মেলা।</p>
+
+            <p>তবুও আপনার শেখানো কথাগুলো রবে,<br>জীবনের প্রতিটি বাঁকে স্মৃতি হয়ে জাগবে।<br>আপনার জন্য প্রার্থনা করি প্রতিটি দিন-রাতে,<br>সুখের আলো ছড়িয়ে পড়ুক আপনার জীবনপথে।<br>হাসি থাকুক মুখে আপনার, শান্তি থাকুক প্রাণে,<br>সুস্থ থাকুন, ভালো থাকুন—দোয়া করি মনে।</p>
+
+            <p>আপনি শুধু শিক্ষক নন, অনুপ্রেরণার নাম,<br>শ্রদ্ধার আসনে থাকবেন চিরকাল, প্রিয় রায়হানা ম্যাম।</p>
+          </div>
+
+          <div class="signature-block bn">
+            — আপনার স্নেহের ছাত্র, জিহাদ ❤️
+          </div>
+        </article>
       </div>
     </section>
 
-    <!-- 8. Closing -->
-    <section id="closing" class="section section--tight reveal" aria-labelledby="closing-title">
-      <div class="container">
-        <div style="max-width:760px;margin-left:auto;margin-right:auto;">
-          <header class="page-header" style="text-align:center;margin-bottom:var(--space-10);">
-            <p class="page-subtitle en">With Love, Dear Raihana</p>
-            <h2 id="closing-title" class="section-title bn-title" style="text-align:center;">শেষ পৃষ্ঠা — With Love, Dear Raihana</h2>
-            <hr class="divider divider--gold" aria-hidden="true">
-          </header>
+    <!-- 06. Gratitude -->
+    <section id="gratitude" class="section section--alt reveal" aria-labelledby="gratitude-title">
+      <div class="container container--narrow">
+        <header class="page-header">
+          <p class="page-subtitle en">Thank You Mam ❤️</p>
+          <h2 id="gratitude-title" class="section-title bn-title">কৃতজ্ঞতা — Thank You Mam ❤️</h2>
+          <hr class="divider--gold" aria-hidden="true">
+        </header>
 
-          <p class="bn letter-body" style="text-align:center;line-height:1.9;">প্রতিটি সুন্দর গল্পের কিছু বিশেষ মানুষ থাকে। আমার জীবনের গল্প আপনি তেমনই একজন মানুষ। এই ছোট্ট ওয়েবসাইটটি হয়তো খুব বড় কিছু নয়, এখানে পৃথিবীর সবচেয়ে দামি কোনো উপহার নেই। কিন্তু এর প্রতিটি পৃষ্ঠা সাজানো হয়েছে আমার আন্তরিক শ্রদ্ধা, কৃতজ্ঞতা ও সুন্দর কিছু অনুভূতি দিয়ে।</p>
+        <article class="editorial-card">
+          <p class="bn letter-body">জীবনে কিছু মানুষের অবদান কখনো পরিমাপ করা যায় না। তাদের দেওয়া সময়, স্নেহ, পরামর্শ ও অনুপ্রেরণা আমাদের জীবনের পথচলায় অমূল্য সম্পদ হয়ে থাকে।</p>
 
-          <p class="bn letter-body" style="text-align:center;line-height:1.9;">আপনার জড়িয়ে থাকা স্মৃতিগুলো আমার কাছে সবসময় বিশেষ হয়ে থাকবে। জানি না ভবিষ্যতে কতটা পথ একসাথে চলার সুযোগ হবে, তবে আপনার থেকে পাওয়া শিক্ষা, স্নেহ ও অনুপ্রেরণা আমার জীবনের পথচলায় থাকবে। আপনার জন্য রইল অন্তরের গভীর থেকে দোয়া ও শুভকামনা। আল্লাহ আপনাকে সুস্থ রাখুন, দীর্ঘ জীবন দান করুন এবং জীবনের প্রতিটি দিন আনন্দে ভরিয়ে দিন।</p>
+          <p class="bn letter-body">রায়হানা ম্যাম, আপনার প্রতি আমার কৃতজ্ঞতা প্রকাশ করার মতো যথেষ্ট শব্দ আমার জানা নেই। আপনি যেভাবে একজন শিক্ষকের দায়িত্বের পাশাপাশি একজন আপন মানুষের মতো খোঁজ নিয়েছেন, সাহস দিয়েছেন এবং ভালো কিছু করার অনুপ্রেরণা জুগিয়েছেন, তা আমার কাছে অনেক বড় পাওনা। হয়তো আপনার কাছে এগুলো খুব সাধারণ কিছু বিষয়, কিন্তু আমার কাছে এগুলো অসাধারণ কিছু স্মৃতি।</p>
+
+          <p class="bn letter-body">আপনার কাছ থেকে পাওয়া শিক্ষা ও স্নেহ আমি সবসময় সম্মানের সাথে মনে রাখব। আল্লাহর কাছে একটাই প্রার্থনা—আপনি যেন সবসময় সুস্থ, সুন্দর ও আনন্দময় জীবন লাভ করেন। আমার জীবনের সুন্দর কিছু অধ্যায়ে আপনার অবদান শ্রদ্ধার সাথে লেখা থাকবে। ধন্যবাদ ম্যাম, আমার জীবনে এমন একজন অনুপ্রেরণার মানুষ হয়ে থাকার জন্য।</p>
 
           <div class="botanical-divider" aria-hidden="true">
-            <svg viewBox="0 0 400 60" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="divider3-title">
-              <title id="divider3-title">সোনালি ফুলের ডিভাইডার</title>
-              <path d="M20 30 Q40 10 60 30 T100 30 T140 30 T180 30 T220 30 T260 30 T300 30 T340 30 T380 30" fill="none" stroke="var(--accent-gold-decor)" stroke-width="2" stroke-linecap="round"/>
-              <circle cx="200" cy="30" r="4" fill="var(--accent-gold)"/>
+            <svg viewBox="0 0 320 36" xmlns="http://www.w3.org/2000/svg">
+              <path d="M16 18 H128 M192 18 H304" stroke="#C6A15B" stroke-width="1.2" stroke-linecap="round" opacity="0.7"/>
+              <path d="M160 6 C164 12, 168 15, 172 18 C168 21, 164 24, 160 30 C156 24, 152 21, 148 18 C152 15, 156 12, 160 6 Z" fill="#D94C79" opacity="0.85"/>
             </svg>
           </div>
 
-          <div style="display:flex;flex-direction:column;gap:var(--space-3);align-items:center;margin-bottom:var(--space-8);">
-            <figure style="border:1px solid var(--border-color);border-radius:var(--radius-lg);overflow:hidden;background:var(--bg-surface);aspect-ratio:4/5;width:min(320px,90vw);">
-              <img src="assets/img/raihana-02.jpeg" alt="রায়হানা ম্যামের হিজাব পোর্ট্রেট — Hijab portrait" width="320" height="400" loading="lazy" decoding="async" class="hijab" style="width:100%;height:100%;object-fit:cover;object-position:top center;display:block;" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22320%22 height=%22400%22 viewBox=%220 0 320 400%22%3E%3Crect width=%22320%22 height=%22400%22 fill=%22rgba(184,142,26,0.10)%22 stroke=%22rgba(184,142,26,0.35)%22 stroke-width=%222%22 rx=%2212%22/%3E%3Ctext x=%22160%22 y=%22210%22 font-family=%22Georgia,serif%22 font-size=%2232%22 fill=%22rgba(184,142,26,0.45)%22 text-anchor=%22middle%22%3EZ%3C/text%3E%3C/svg%3E';this.alt='ফলাফল পাওয়া যায়নি (illustration);'">
-            </figure>
-            <p class="caption muted" style="text-align:center;">চিরস্মরণীয় মুহূর্ত — A memorable moment</p>
+          <div class="signature-block bn" style="border-top:none;padding-top:0;margin-top:0;">
+            — আপনার স্নেহের ছাত্র, জিহাদ ❤️
           </div>
 
-          <p style="text-align:center;font-size:var(--fs-title);font-weight:600;color:var(--ink-heading);margin-bottom:var(--space-4);">শ্রদ্ধা কখনো শেষ হয় না, কৃতজ্ঞতা কখনো পুরোনো হয় না।</p>
-          <p style="text-align:center;font-weight:600;color:var(--ink-heading);">অনেক শ্রদ্ধা ও ভালোবাসায়, আপনার স্নেহের ছাত্র জিহাদ ❤️</p>
-
-          <div style="text-align:center;margin-top:var(--space-6);">
-            <button class="btn btn--primary print-btn" style="min-height:48px;">প্রিন্ট / PDF হিসেবে সংরক্ষণ করুন — Print or Save as PDF</button>
+          <div class="prayer-highlight">
+            <p class="bn">আল্লাহ আপনাকে সুস্থ রাখুন, দীর্ঘ জীবন দান করুন এবং জীবনের প্রতিটি দিন আনন্দে ভরিয়ে দিন।</p>
           </div>
+        </article>
+      </div>
+    </section>
 
-          <div class="attribution" style="margin-top:var(--space-12);padding-top:var(--space-6);border-top:1px solid var(--border-color-soft);text-align:center;">
-            <p class="caption" style="font-weight:600;color:var(--ink-heading);">Made with Respect &amp; Gratitude — By Zihad</p>
+    <!-- 07. Quotes -->
+    <section id="quotes" class="section reveal" aria-labelledby="quotes-title">
+      <div class="container">
+        <header class="page-header">
+          <p class="page-subtitle en">Words That Will Stay in the Heart ❤️</p>
+          <h2 id="quotes-title" class="section-title bn-title">বিশেষ উক্তি — কিছু কথা, যা হৃদয়ে থেকে যাবে ❤️</h2>
+          <hr class="divider--gold" aria-hidden="true">
+        </header>
+
+        <div class="quote-grid">
+          <blockquote class="quote-card">
+            <p>“মায়ের পর জীবনের পথে কিছু মানুষ মমতার আরেকটি আশ্রয় হয়ে আসেন।”</p>
+            <footer class="cite">— জিহাদ ❤️</footer>
+          </blockquote>
+          <blockquote class="quote-card">
+            <p>“সব সম্পর্কের নাম হয় না, কিছু সম্পর্ক তৈরি হয় শ্রদ্ধা, স্নেহ আর বিশ্বাস দিয়ে।”</p>
+            <footer class="cite">— জিহাদ ❤️</footer>
+          </blockquote>
+          <blockquote class="quote-card">
+            <p>“একজন ভালো শিক্ষক শুধু পরীক্ষায় ভালো ফল করতে শেখান না, ভালো মানুষ হতেও অনুপ্রাণিত করেন।”</p>
+            <footer class="cite">— জিহাদ ❤️</footer>
+          </blockquote>
+          <blockquote class="quote-card">
+            <p>“কিছু মানুষের দেওয়া সাহস হয়তো কয়েক মুহূর্তের, কিন্তু সেই সাহসের স্মৃতি থেকে যায় সারাজীবন।”</p>
+            <footer class="cite">— জিহাদ ❤️</footer>
+          </blockquote>
+          <blockquote class="quote-card">
+            <p>“সময়ের সাথে অনেক কিছু বদলে যায়, কিন্তু কিছু মানুষের প্রতি শ্রদ্ধা কখনো বদলায় না।”</p>
+            <footer class="cite">— জিহাদ ❤️</footer>
+          </blockquote>
+          <blockquote class="quote-card">
+            <p>“আপনি আমার জীবনের এমন একজন মানুষ, যাদের থেকে পাওয়া শিক্ষা ও স্নেহ সবসময় মনে রাখতে চাই।”</p>
+            <footer class="cite">— জিহাদ ❤️</footer>
+          </blockquote>
+        </div>
+
+        <p class="quotes-closing bn">মায়ের পর, মায়ের মতো—আপনি আমার শ্রদ্ধা ও কৃতজ্ঞতার এক সুন্দর নাম।</p>
+      </div>
+    </section>
+
+    <!-- 08. Closing -->
+    <section id="closing" class="section section--alt reveal" aria-labelledby="closing-title">
+      <div class="container container--narrow">
+        <header class="page-header">
+          <p class="page-subtitle en">With Love, Dear Raihana</p>
+          <h2 id="closing-title" class="section-title bn-title">শেষ পৃষ্ঠা — With Love, Dear Raihana</h2>
+          <hr class="divider--gold" aria-hidden="true">
+        </header>
+
+        <p class="bn letter-body closing-lead">প্রতিটি সুন্দর গল্পের কিছু বিশেষ মানুষ থাকে। আমার জীবনের গল্প আপনি তেমনই একজন মানুষ। এই ছোট্ট ওয়েবসাইটটি হয়তো খুব বড় কিছু নয়, এখানে পৃথিবীর সবচেয়ে দামি কোনো উপহার নেই। কিন্তু এর প্রতিটি পৃষ্ঠা সাজানো হয়েছে আমার আন্তরিক শ্রদ্ধা, কৃতজ্ঞতা ও সুন্দর কিছু অনুভূতি দিয়ে।</p>
+
+        <p class="bn letter-body closing-lead">আপনার জড়িয়ে থাকা স্মৃতিগুলো আমার কাছে সবসময় বিশেষ হয়ে থাকবে। জানি না ভবিষ্যতে কতটা পথ একসাথে চলার সুযোগ হবে, তবে আপনার থেকে পাওয়া শিক্ষা, স্নেহ ও অনুপ্রেরণা আমার জীবনের পথচলায় থাকবে। আপনার জন্য রইল অন্তরের গভীর থেকে দোয়া ও শুভকামনা। আল্লাহ আপনাকে সুস্থ রাখুন, দীর্ঘ জীবন দান করুন এবং জীবনের প্রতিটি দিন আনন্দে ভরিয়ে দিন।</p>
+
+        <div class="botanical-divider" aria-hidden="true">
+          <svg viewBox="0 0 320 36" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 18 H128 M192 18 H304" stroke="#C6A15B" stroke-width="1.2" stroke-linecap="round" opacity="0.7"/>
+            <path d="M160 6 C164 12, 168 15, 172 18 C168 21, 164 24, 160 30 C156 24, 152 21, 148 18 C152 15, 156 12, 160 6 Z" fill="#D94C79" opacity="0.85"/>
+          </svg>
+        </div>
+
+        <figure class="feature-figure" style="margin-bottom:var(--space-8);">
+          <div class="feature-frame" style="width:min(300px,82vw);">
+            <img
+              src="assets/img/raihana-02.jpeg"
+              alt="কদমতলা কলেজ শিক্ষা সফর ২০২৬ কুয়াকাটায় চিরস্মরণীয় মুহূর্ত"
+              width="300"
+              height="375"
+              loading="lazy"
+              decoding="async"
+              onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22375%22 viewBox=%220 0 300 375%22%3E%3Crect width=%22300%22 height=%22375%22 fill=%22%23FCE8ED%22 rx=%2216%22/%3E%3Ctext x=%22150%22 y=%22195%22 font-family=%22Georgia,serif%22 font-size=%2236%22 fill=%22%23831B43%22 text-anchor=%22middle%22%3E♥%3C/text%3E%3C/svg%3E';"
+            >
           </div>
+          <figcaption class="caption bn" style="text-align:center;">চিরস্মরণীয় মুহূর্ত — A memorable moment</figcaption>
+        </figure>
+
+        <p class="closing-statement bn">শ্রদ্ধা কখনো শেষ হয় না, কৃতজ্ঞতা কখনো পুরোনো হয় না।</p>
+        <p class="closing-signature bn">অনেক শ্রদ্ধা ও ভালোবাসায়, আপনার স্নেহের ছাত্র জিহাদ ❤️</p>
+
+        <div style="text-align:center;margin-top:var(--space-6);">
+          <button class="btn btn--primary print-btn" type="button">প্রিন্ট / PDF হিসেবে সংরক্ষণ করুন — Save as PDF</button>
         </div>
       </div>
     </section>
 
   </main>
 
-  <footer style="border-top:1px solid var(--border-color-soft);padding:var(--space-8) var(--space-4);text-align:center;">
-    <p class="caption" style="color:var(--ink-muted);">Made with Respect &amp; Gratitude — By Zihad</p>
-    <p class="caption" style="color:var(--ink-muted);font-size:var(--fs-xs);margin-top:var(--space-2);">Hosted on GitHub Pages · https://saidor98.github.io/Dear-Raihana-Mam/</p>
+  <footer class="site-footer">
+    <p class="caption en" style="font-weight:600;color:var(--ink-heading);margin-bottom:var(--space-1);">Made with Respect &amp; Gratitude — By Zihad</p>
+    <p class="caption en" style="font-size:var(--fs-xs);">Dear Raihana Mam ❤️ · A Special Tribute</p>
   </footer>
 
   <!-- Lightbox -->
   <div class="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="ছবি বিস্তারিত — Image lightbox">
-    <button class="lightbox__close" aria-label="বন্ধ করুন — Close">✕</button>
-    <button class="lightbox__prev" aria-label="পূর্ববর্তী ছবি — Previous">‹</button>
-    <img class="lightbox__img" src="" alt="" />
-    <button class="lightbox__next" aria-label="পরবর্তী ছবি — Next">›</button>
-    <div class="lightbox__caption"></div>
-    <div class="lightbox__meta"></div>
+    <button class="lightbox__close" type="button" aria-label="বন্ধ করুন — Close">✕</button>
+    <button class="lightbox__prev" type="button" aria-label="পূর্ববর্তী ছবি — Previous">‹</button>
+    <div class="lightbox__stage">
+      <img class="lightbox__img" src="" alt="" />
+      <div class="lightbox__caption"></div>
+      <div class="lightbox__meta"></div>
+    </div>
+    <button class="lightbox__next" type="button" aria-label="পরবর্তী ছবি — Next">›</button>
   </div>
 
   <script src="assets/js/data.js"></script>
