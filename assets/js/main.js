@@ -7,6 +7,11 @@
    ------------------------------------------------------------------ */
 (function () {
   const DATA = window.DATA || {};
+  // ---- Reveal all section content on page load ----
+  const revealTargets = document.querySelectorAll(".reveal-target");
+  revealTargets.forEach((target) => {
+    target.classList.add("is-visible");
+  });
   const navLinks = document.querySelectorAll(".nav-links a, .drawer-nav a");
   const sections = document.querySelectorAll("section[id]");
   const drawer = document.querySelector(".site-drawer");
