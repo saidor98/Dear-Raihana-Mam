@@ -69,7 +69,7 @@ window.DATA = {
     items: [
       {
         id: "mem-1",
-        src: "assets/img/gallery/portrait-1.webp",
+        src: "assets/img/raihana-01.jpeg",
         altBn: "রায়হানা ম্যামের পোর্ট্রেট ছবি",
         altEn: "Portrait of Raihana Mam",
         captionBn: "শিক্ষা সফর-২০২৬ — কদমতলা কলেজ, কুয়াকাটা",
@@ -78,7 +78,7 @@ window.DATA = {
       },
       {
         id: "mem-2",
-        src: "assets/img/gallery/portrait-2.webp",
+        src: "assets/img/raihana-02.jpeg",
         altBn: "রায়হানা ম্যামের হিজাব পোর্ট্রেট",
         altEn: "Hijab portrait of Raihana Mam",
         captionBn: "সমুদ্রসৈকতে একটি সুন্দর মুহূর্ত",
@@ -87,7 +87,7 @@ window.DATA = {
       },
       {
         id: "mem-3",
-        src: "assets/img/gallery/tour-1.webp",
+        src: "assets/img/raihana-03.jpeg",
         altBn: "কুয়াকাটা সমুদ্রসৈকতে গোষ্ঠী ছবি",
         altEn: "Group photo at Kuakata sea beach",
         captionBn: "সাগরপাড়ের আনন্দঘন সময়",
@@ -96,7 +96,7 @@ window.DATA = {
       },
       {
         id: "mem-4",
-        src: "assets/img/gallery/tour-2.webp",
+        src: "assets/img/raihana-04.jpeg",
         altBn: "শিক্ষার্থীদের সাথে স্মৃতি",
         altEn: "Memories with dear students",
         captionBn: "প্রিয় শিক্ষার্থীর সাথে স্মৃতি",
@@ -105,7 +105,7 @@ window.DATA = {
       },
       {
         id: "mem-5",
-        src: "assets/img/gallery/tour-3.webp",
+        src: "assets/img/raihana-05.jpeg",
         altBn: "রায়হানা ম্যামের চিরস্মরণীয় মুহূর্ত",
         altEn: "A memorable moment with Raihana Mam",
         captionBn: "চিরস্মরণীয় মুহূর্ত",
